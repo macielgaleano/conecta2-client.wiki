@@ -1,21 +1,18 @@
-In this proyect we will starting using ¡React!, so we have to create lots of components that contains Front-End(client) information.  
+In this project we will starting using ¡React!, so we have to create lots of components that contains Front-End(client) information.  
 
-HOME:
-Welcome,
-Login-Registro,
-Nav,
-CreateNote,
-ListNotes , that receive a prop([1 user ...N users]),
-Note,
-SuggestionProfiles.
+## HOME && PROFILE
 
-CONFIGURATION PROFILE:
-Configuration,
-ConfigurationImage, 
-ConfigurationData.
+`* <Nav/>`
+`* <CreateNote/>`
+`* <ListNotes/>` that receive a prop([1 user ...N users]),
+`* <Note/>`
+`* <SuggestionProfiles/>`
+`* <Profile/>`
+`* <FollowedAndFollowers/>`
+`* <Like/>`
 
-PROFILE: 
-Profile,
-FollowedAndFollowers,
-Like.
+## CONFIGURATION
+`* <Configuration/>`
+`* <ConfigurationImage/>`
+`* <ConfigurationData/>`
 
